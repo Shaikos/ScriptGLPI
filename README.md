@@ -33,7 +33,7 @@ More info in the 📄 [Docs](https://glpi-install.readthedocs.io/en/latest/insta
 - A fresh **Debian/Ubuntu** server
 - Root privileges (`sudo`)
 - Internet access
-
+- You need Git ```sudo apt install git```
 ---
 
 ## 🚀 How to Use
@@ -48,7 +48,7 @@ cd ScriptGLPI
 2. **Run the script as root:**
 
 ```bash
-sudo ./install_glpi_en.sh
+sudo bash ./install_glpi_en.sh
 ```
 *(or `install_glpi_fr.sh` if you want the French version)*
 
@@ -65,7 +65,7 @@ sudo ./install_glpi_en.sh
    - After completing the GLPI web installation wizard, **run the script** to rename the `install.php` file:
 
 ```bash
-sudo ./auto_remove_install_php_en.sh
+sudo bash ./auto_remove_install_php_en.sh
 ```
 
 *(or `install_glpi_fr.sh` if you want the French version)*
