@@ -170,15 +170,15 @@ else
 fi
 
 # Activer PHP sur Apache
-a2dismod php$PHP_VERSION
-a2enmod php$PHP_VERSION
-systemctl restart apache2
+a2dismod php$PHP_VERSION >> /var/log/glpi_install.log 2>&1
+a2enmod php$PHP_VERSION >> /var/log/glpi_install.log 2>&1
+systemctl restart apache2 >> /var/log/glpi_install.log 2>&1
 
 # Activer les modules Apache
-a2enmod rewrite
-a2ensite glpi
-a2dissite 000-default
-systemctl reload apache2
+a2enmod rewrite >> /var/log/glpi_install.log 2>&1
+a2ensite glpi >> /var/log/glpi_install.log 2>&1
+a2dissite 000-default >> /var/log/glpi_install.log 2>&1
+systemctl reload apache2 >> /var/log/glpi_install.log 2>&1
 
 # === Fin de l'installation ===
 IP=$(hostname -I | awk '{print $1}')
