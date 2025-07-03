@@ -89,6 +89,7 @@ sudo bash ./auto_remove_install_php_en.sh
 
 - This script **does not** install SSL certificates. You should manually set up HTTPS if needed.
 - Ensure your server's firewall allows HTTP/HTTPS traffic (ports 80/443).
+- If you run into any trouble, please refer to the log file for more information. (`sudo nano /var/log/glpi_install.log`)
 
 ---
 
