@@ -68,7 +68,7 @@ sudo bash ./install_glpi_en.sh
 sudo bash ./auto_remove_install_php_en.sh
 ```
 
-*(or `install_glpi_fr.sh` if you want the French version)*
+*(or `auto_remove_install_php_fr.sh` if you want the French version)*
 
 ---
 
