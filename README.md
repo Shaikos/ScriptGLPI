@@ -5,7 +5,6 @@
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge">
   <img src="https://img.shields.io/badge/GLPI-11.0.13-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/OS-Debian%2FUbuntu-yellow?style=for-the-badge">
-  <img alt="GLPI IMG" src="https://glpi-project.org/wp-content/uploads/2022/01/assets-2.png">
 </p>
 
 ---
@@ -14,7 +13,7 @@ This script automates the full installation of **GLPI** (default 11.0.13, any ve
 It installs and configures **Apache**, **MariaDB**, **PHP**, and sets up GLPI ready to use.
 
 ### ✨ Features
-- Uses the PHP version shipped by your distribution when it is recent enough, and only adds the [Ondřej Surý](https://deb.sury.org/) repository when needed
+- Uses the PHP version shipped by your distribution when it is recent enough, and only adds the 'https://deb.sury.org/' repository when needed
 - Checks that the chosen PHP version meets GLPI requirements (PHP ≥ 8.2 for GLPI 11+)
 - Moves `config`, `files` and logs out of the web root (`/etc/glpi`, `/var/lib/glpi`, `/var/log/glpi`) following the official GLPI recommendations
 - Creates the database and user (safe to re-run), imports MariaDB time zones
