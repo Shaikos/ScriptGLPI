@@ -90,10 +90,11 @@ sudo bash ./auto_remove_install_php_en.sh
 |-------------|-------------|---------------------|
 | **Debian**  | 11          | ✅ Compatible (PHP from sury.org) |
 | **Debian**  | 12          | ✅ Compatible       |
-| **Debian**  | 13          | ⚠️ Not tested       |
+| **Debian**  | 13          | ✅ Compatible       |
 | **Ubuntu**  | 22.04       | ⚠️ Not tested (PHP from ondrej PPA) |
 | **Ubuntu**  | 24.04       | ✅ Compatible       |
-| **Ubuntu**  | 25.04 / 25.10 | ⚠️ Not tested (native PHP) |
+| **Ubuntu**  | 25.04       | ✅ Compatible       |
+| **Ubuntu**  | 26.04       | ✅ Compatible       |
 
 ---
 
